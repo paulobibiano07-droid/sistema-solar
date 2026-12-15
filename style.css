@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+.pai{
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+
+
+
+.caixa{
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   justify-content:space-around;
+   align-items: flex-start;
+   border: 2px solid blue;
+
+.item1{
+
+    background-color: lightgreen;
+}
+
+
+
+   .item2{
+
+    background-color: lightblue;
+   }
+}
+
+
+.item3{
+    
+    background-color: lightcoral;
+}
+
+.quadrado{
+    width:100px;
+    height: 100px;
+    background-color: beige;
+    display: inline-block;
+}
+
+a{
+    background-color: aquamarine;
+    padding: 10px 20px;
+    border: 6px;
+    display: inline-block;
+   
+}
