@@ -1,52 +1,122 @@
-@import "tailwindcss";
 
-.pai{
+*{
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b1026;
+    color: #e8ecff;
+    font-family: system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+header{
     display: flex;
-    gap:10px;
+    flex-flow: column ;
     align-items: center;
+    padding: 1rem;
+    font-size: 20px;
+    gap: 1rem;
 }
 
+h1{
+    margin: 0;
+}
 
-
-.caixa{
-    height: 300px;
+ nav ul{
+    list-style: none;
     display: flex;
-    flex-direction: column;
-    gap: 20px;
-   justify-content:space-around;
-   align-items: flex-start;
-   border: 2px solid blue;
-
-.item1{
-
-    background-color: lightgreen;
-}
-
-
-
-   .item2{
-
-    background-color: lightblue;
-   }
-}
-
-
-.item3{
-    
-    background-color: lightcoral;
-}
-
-.quadrado{
-    width:100px;
-    height: 100px;
-    background-color: beige;
-    display: inline-block;
+    flex-direction:row;
+    gap: 1rem;
+    margin:0;
+    padding:0;
 }
 
 a{
-    background-color: aquamarine;
-    padding: 10px 20px;
-    border: 6px;
-    display: inline-block;
+    color:#ffb347;
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+main{
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+article{
+    background-color: #151c3a;
+    border: 1px solid #2a3563;
+    border-radius: 12px;
+    padding: 1rem;
+    margin: 1rem;
+   text-align: center;
+  
+}
+
+article ul{
+    
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.astro{
+  width:5rem;
+   height:5rem;
+   border-radius:50%; 
+   margin: 0 auto;
    
+}
+
+.sol{
+    background-color:#ffcc33;
+    width: 8rem;
+    height: 8rem;
+}
+
+.mercurio{
+    background-color:#b1a79c;
+
+}
+
+.venus{
+    background-color:#e8c27a;
+}
+
+.marte{
+    background-color:#c1583a;
+}
+
+.terra{
+    background-color:#3f7fd0;
+}
+
+.asteroides-a{
+    background-color:#8a8178;
+}
+
+.asteroides-b{
+    background-color:#6f6a66;
+}
+
+@media (min-width: 48rem) {
+    header{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    article{
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        text-align: left;
+
+        .astro{
+            margin: 0;
+            flex-shrink: 0;
+        }
+    }
 }
