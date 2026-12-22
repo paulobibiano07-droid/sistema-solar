@@ -33,13 +33,12 @@ h1{
 }
 
 a{
+    --webkit-tap-highlight-color: transparent;
     color:#ffb347;
     text-decoration: none;
 }
 
-a:hover{
-    text-decoration: underline;
-}
+
 
 main{
     max-width: 60rem;
@@ -118,5 +117,16 @@ article ul{
             margin: 0;
             flex-shrink: 0;
         }
+    }
+}
+
+
+@media (hover:hover) {
+    a:hover{
+        text-decoration: underline;
+    }
+    nav a:hover{
+        background: #151c3a;
+        color: #ffb347;
     }
 }
