@@ -4,8 +4,8 @@
 }
 
 body {
-    background-color: #0b1026;
-    color: #e8ecff;
+    background-color: #0b0d1a;
+    color: #f2f2f2;
     font-family: system-ui, sans-serif;
     line-height: 1.6;
 }
@@ -46,13 +46,12 @@ main{
 }
 
 article{
-    background-color: #151c3a;
+    background-color: #1c2040;
     border: 1px solid #2a3563;
     border-radius: 12px;
     padding: 1rem;
     margin: 1rem;
    text-align: center;
-  
 }
 
 article ul{
@@ -72,8 +71,8 @@ article ul{
 
 .sol{
     background-color:#ffcc33;
-    width: 8rem;
-    height: 8rem;
+    width: 10rem;
+    height: 10rem;
 }
 
 .mercurio{
@@ -95,13 +94,19 @@ article ul{
 
 .jupiter{
     background-color: #d9a066;
+    width: 8rem;
+    height: 8rem;
 }
 
 .saturno{
     background-color:#e3c27a;
+    width: 6rem;
+    height: 6rem;
 }
 .urano{
     background-color:#7ad0d6;
+    width: 5.5rem;
+    height: 5.5rem;
 }
 
 .netuno{
