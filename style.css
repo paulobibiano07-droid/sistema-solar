@@ -59,6 +59,16 @@ article ul{
     list-style: none;
     padding: 0;
     margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+article ul li{
+    border: 1px solid #2a3563;
+    border-radius:999px;
+    padding: 0.25rem 0.75rem;
 }
 
 .astro{
