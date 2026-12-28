@@ -136,6 +136,10 @@ article ul li{
         flex-direction: row;
         justify-content: space-between;
     }
+    
+    #planetas { display: flex; flex-wrap: wrap; gap: 1rem; }
+    #planetas h2 { flex-basis: 100%; }
+    #planetas article { flex: 1 1 300px; }
 
     article{
         display: flex;
@@ -147,6 +151,8 @@ article ul li{
             margin: 0;
             flex-shrink: 0;
         }
+        
+        
     }
 }
 
