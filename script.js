@@ -9,41 +9,41 @@ const sistemaSolar = [
 {nome: "Jupiter",secao:"planetas", classe:"jupiter", diametro: 139820, luas: 115},
 {nome: "Saturno ",secao:"planetas", classe:"saturno", diametro: 116460, luas:292},
 {nome:"Urano",secao:"planetas",classe:"urano", diametro:50724, luas:29},
-{nome:"Netuno ",secao:"planetas", classe:"netuno", diametro:49244, luas: 16}
+{nome:"Netuno ",secao:"planetas", classe:"netuno", diametro:49244, luas: 16},
+{nome:"Vesta",secao:"asteroides",classe:"asteroides-a",diametro:525,luas:0},
+{nome:"Palas",secao:"asteroides",classe:"asteroides-b",diametro:512,luas:0}
 ];
 
 
-//Criação do conteúdo da Seção planetas 
-for (let i = 0; i< sistemaSolar.length; i++) { 
+//Criação da função da criação de cada card
 
-const secao = document.querySelector( "#" + sistemaSolar[i].secao);
-
-const astro = sistemaSolar[i];
-
-const card = document.createElement("article");
-
-const desenho = document.createElement("div");
-desenho.className = "astro " + astro.classe;
-
-const h3 = document.createElement("h3");
-h3.textContent = astro.nome;
-
-const lista = document.createElement("ul");
-
-const distancia = document.createElement("li");
-distancia.textContent = "Diâmetro: " + astro.diametro.toLocaleString("pt-BR");
-
-const satelites = document.createElement("li");
-satelites.textContent = "Luas: " + astro.luas;
-
-
-card.appendChild(desenho);
-card.appendChild(h3);
-lista.appendChild(distancia);
-lista.appendChild(satelites);
-card.appendChild(lista);
-secao.appendChild(card);
+function criarCard(astro) {
+    const secao = document.querySelector("#" + astro.secao);
+    const card = document.createElement("article");
+    const circulo = document.createElement("div");
+    circulo.className ="astro " + astro.classe;
+    const titulo = document.createElement("h3");
+    titulo.textContent = astro.nome;
+    const lista = document.createElement("ul");
+    const distancia = document.createElement("li");
+    distancia.textContent = "Diâmetro: " + 
+    astro.diametro.toLocaleString("pt-BR")
+    const satelites = document.createElement("li");
+    satelites.textContent ="Luas: " +  astro.luas;
+    
+    secao.appendChild(card);
+    card.appendChild(circulo);
+    card.appendChild(titulo);
+    card.appendChild(lista);
+    lista.appendChild(distancia);
+    lista.appendChild(satelites);
+  
 }
+
+// Fazendo a repetição 
+
+sistemaSolar.forEach(criarCard)
+
 
 
 
