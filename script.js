@@ -6,37 +6,7 @@ const astros = [
 {nome: "Terra", classe: "terra",diametro: 12742, luas: 1},
 {nome: "Marte", classe: "marte",diametro:6779, luas: 2 }
 ];
-//Criação da Seção Planetas 
-const secao = document.querySelector("#planetas");
-//Criação do conteúdo da Seção planetas 
-for (let i = 0; i< astros.length; i++) { 
 
-const astro = astros[i];
-
-const card = document.createElement("article");
-
-const desenho = document.createElement("div");
-desenho.className = "astro " + astro.classe;
-
-const h3 = document.createElement("h3");
-h3.textContent = astro.nome;
-
-const lista = document.createElement("ul");
-
-const distancia = document.createElement("li");
-distancia.textContent = "Diâmetro: " + astro.diametro + " km";
-
-const satelites = document.createElement("li");
-satelites.textContent = "Luas: " + astro.luas;
-
-
-card.appendChild(desenho);
-card.appendChild(h3);
-lista.appendChild(distancia);
-lista.appendChild(satelites);
-card.appendChild(lista);
-secao.appendChild(card);
-}
 
 
 
