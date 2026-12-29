@@ -1,21 +1,24 @@
 
 // conteúdo da Seção Planetas 
-const astros = [
-{nome: "Mercúrio ", classe: "mercurio", diametro: 4879, luas: 0},
-{nome: "Vênus", classe: "venus", diametro: 12104, luas: 0},
-{nome: "Terra", classe: "terra",diametro: 12742, luas: 1},
-{nome: "Marte", classe: "marte",diametro:6779, luas: 2 },
-{nome: "Jupiter", classe:"jupiter", diametro: 139820, luas: 115},
-{nome: "Saturno ", classe:"saturno", diametro: 116460, luas:292},
-{nome:"Urano", classe:"urano", diametro:50724, luas:29},
-{nome:"Netuno ", classe:"netuno", diametro:49244, luas: 16}
+const sistemaSolar = [
+{nome: "Sol", secao:"sol", classe:"sol", diametro:1392700, luas:"0"},
+{nome: "Mercúrio ",secao: "planetas", classe: "mercurio", diametro: 4879, luas: 0},
+{nome: "Vênus",secao:"planetas", classe: "venus", diametro: 12104, luas: 0},
+{nome: "Terra",secao:"planetas", classe: "terra",diametro: 12742, luas: 1},
+{nome: "Marte",secao:"planetas", classe: "marte",diametro:6779, luas: 2 },
+{nome: "Jupiter",secao:"planetas", classe:"jupiter", diametro: 139820, luas: 115},
+{nome: "Saturno ",secao:"planetas", classe:"saturno", diametro: 116460, luas:292},
+{nome:"Urano",secao:"planetas",classe:"urano", diametro:50724, luas:29},
+{nome:"Netuno ",secao:"planetas", classe:"netuno", diametro:49244, luas: 16}
 ];
-//Criação da Seção Planetas 
-const secao = document.querySelector("#planetas");
-//Criação do conteúdo da Seção planetas 
-for (let i = 0; i< astros.length; i++) { 
 
-const astro = astros[i];
+
+//Criação do conteúdo da Seção planetas 
+for (let i = 0; i< sistemaSolar.length; i++) { 
+
+const secao = document.querySelector( "#" + sistemaSolar[i].secao);
+
+const astro = sistemaSolar[i];
 
 const card = document.createElement("article");
 
