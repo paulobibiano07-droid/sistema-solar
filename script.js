@@ -20,10 +20,13 @@ const sistemaSolar = [
 function criarCard(astro) {
     const secao = document.querySelector("#" + astro.secao);
     const card = document.createElement("article");
+    secao.appendChild(card);
     const circulo = document.createElement("div");
     circulo.className ="astro " + astro.classe;
+    card.appendChild(circulo);
     const titulo = document.createElement("h3");
     titulo.textContent = astro.nome;
+    card.appendChild(titulo)
     const lista = document.createElement("ul");
     const distancia = document.createElement("li");
     distancia.textContent = "Diâmetro: " + 
@@ -31,9 +34,6 @@ function criarCard(astro) {
     const satelites = document.createElement("li");
     satelites.textContent ="Luas: " +  astro.luas;
     
-    secao.appendChild(card);
-    card.appendChild(circulo);
-    card.appendChild(titulo);
     card.appendChild(lista);
     lista.appendChild(distancia);
     lista.appendChild(satelites);
