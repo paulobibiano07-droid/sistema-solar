@@ -38,8 +38,6 @@ a{
     text-decoration: none;
 }
 
-
-
 main{
     max-width: 60rem;
     margin: 0 auto;
@@ -55,7 +53,9 @@ article{
 }
 
 article p{
-
+color: #b8c0e0;
+line-height: 1.6;
+margin: 0.5rem 0;
 }
 
 article ul{
