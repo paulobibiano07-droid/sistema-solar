@@ -50,6 +50,11 @@ article{
     padding: 1rem;
     margin: 1rem;
    text-align: center;
+   transition: transform 0.3s;
+}
+
+article:active {
+ transform: scale(0.95);
 }
 
 article p{
